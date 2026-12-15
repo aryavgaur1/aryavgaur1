@@ -1,43 +1,29 @@
-<div align="center">
-  <img src="assets/profile-header.svg" alt="Aryav Gaur — building useful software at the intersection of AI and product" width="100%" />
-  <br />
+# Hey, I’m Aryav Gaur 👋
 
-  <a href="https://www.linkedin.com/in/aryav-gaur-330a19412/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/aryavgaur1"><img src="https://img.shields.io/badge/GitHub-aryavgaur1-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Bengaluru-India-5B8DEF?style=flat-square&logo=googlemaps&logoColor=white" alt="Bengaluru, India" />
-</div>
+<img src="assets/roles.svg" width="520" alt="Founder and CEO at Nexora OS, co-founder at NextWaveIndia, and open source contributor at FOSSASIA" />
 
-## Hey, I’m Aryav 👋
+I’m a full-stack developer in Bengaluru studying Applied AI at **Polaris School of Technology**. I founded **Nexora OS** and co-founded **NextWaveIndia**.
 
-I’m an **Applied AI student and full-stack developer** who likes turning practical problems into thoughtful, working products. I work across product thinking, interface design, APIs, and the details that make software dependable.
-
-- 🎓 Integrated B.Tech in Applied AI at **Polaris School of Technology**; expected 2030
-- 🧩 Co-founder and full-stack developer at **NextWaveIndia**
-- 🌱 Interested in applied AI, developer tools, and useful web products
-
-## What I’m building
-
-### Nexora OS
-
-An **AI operating layer for companies that already use tools like Gmail, Slack, Notion, Jira, and Salesforce**. The idea is to connect context across the tools a team already relies on and make everyday workflows more intelligent, without asking teams to replace their existing stack.
-
-## Selected work
-
-| Project | What it does |
-| --- | --- |
-| [TabTrace](https://github.com/aryavgaur1/tabtrace-) | An interactive browser-history simulator with independent tab histories, replay, session import/export, and closed-tab recovery. Includes 90 automated tests and model-checked action sequences. |
-| [TalentMatch](https://github.com/aryavgaur1/Talent-match-on-job-training-) | A job-matching prototype with applicant and recruiter workflows, explainable weighted scoring, filters, and CSV export using sample data. |
-| [Enterprise AI OS](https://github.com/aryavgaur1/Ai-operating-system) | A TypeScript monorepo prototype exploring an AI layer over Slack, Jira, Gmail, Salesforce, and Notion, with retrieval and human-gated actions. Integrations and model calls currently use mocks. |
-| [Classic Silver Palace](https://github.com/aryavgaur1/classic-silver-jwels) | A React and MongoDB e-commerce app with authentication, product search, pagination, and an admin panel. |
-| [NextWaveIndia](https://github.com/aryavgaur1/nextwaveindia-) | Client web projects spanning interface design, animation, backend services, and deployment. |
+[LinkedIn](https://www.linkedin.com/in/aryav-gaur-330a19412/) &nbsp; · &nbsp; [Projects](#selected-work) &nbsp; · &nbsp; [Open source](https://github.com/fossasia/visdom/pull/2157)
 
 ## A few things I’ve worked on
 
-- Built client websites end to end, from interface and motion through Node.js/Express services and deployment.
-- Automated background removal for a client’s **33-product Amazon catalogue**.
-- Contributed to **FOSSASIA’s Visdom**; [PR #2157](https://github.com/fossasia/visdom/pull/2157) adds fractional video frame-rate support with regression tests.
-- Accepted into the **NVIDIA 6G Developer Program**.
-- Community roles include **Techfest, IIT Bombay** college ambassador and **Google Developer Groups** contributor.
+- **Techfest, IIT Bombay** — As a College Ambassador, I help students find workshops, competitions and keynote sessions.
+- **Google Developer Groups** — I was accepted into GDG and contribute to the developer community in India.
+- **Developer badges** — I earned [Google Developer Group discovery](https://www.linkedin.com/feed/update/urn:li:activity:7526982240757497856/) and [Google Cloud & NVIDIA community member](https://www.linkedin.com/feed/update/urn:li:activity:7526982240757497856/).
+- **NVIDIA 6G Developer Program** — I was [accepted into the program](https://www.linkedin.com/feed/update/urn:li:activity:7535407560917487618/) to explore AI for wireless networks with NVIDIA AI Aerial.
+- **FOSSASIA** — I proposed a [fix for Visdom’s Python client](https://github.com/fossasia/visdom/pull/2157) so a video recorded at 29.97 fps keeps its original frame rate.
+- **[Nexora OS](https://github.com/aryavgaur1/Ai-operating-system)** — At my startup, I built an AI operating system prototype that brings Gmail, Slack, Notion, Jira and Salesforce together in one workspace.
+
+<a href="https://github.com/aryavgaur1/Ai-operating-system"><img src="assets/workspace.svg" width="100%" alt="Nexora OS brings Gmail, Slack, Notion, Jira and Salesforce into one workspace" /></a>
+
+**“Why is Project Phoenix delayed?”** In the [Nexora OS demo](https://github.com/aryavgaur1/Ai-operating-system#running-it-locally), the answer draws on Slack messages, Jira tickets and Notion notes. Ask it to email the client and the draft goes to a person for approval. The public demo uses sample data and simulated integrations.
+
+## Selected work
+
+- **[TabTrace](https://github.com/aryavgaur1/tabtrace-)** lets you replay a browsing session, inspect each tab’s history and recover closed tabs. I checked 6,000 actions against an independent model of browser history.
+- **TalentMatch** shows applicants and recruiters how each criterion affects a match score. I combined three datasets and kept the source of each record visible.
+- **[NextWaveIndia](https://github.com/aryavgaur1/nextwaveindia-)** is the agency I co-founded. I built client sites including [Classic Silver Palace](https://github.com/aryavgaur1/classic-silver-jwels) and automated background removal for a 33-product Amazon catalogue.
 
 ## Tools I use
 
@@ -52,9 +38,5 @@ An **AI operating layer for companies that already use tools like Gmail, Slack, 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryavgaur1&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </div>
 
-<div align="center">
-  <sub>Building in public, learning by shipping, and improving one release at a time.</sub>
-  <br />
-  <a href="https://www.linkedin.com/in/aryav-gaur-330a19412/">Say hello on LinkedIn</a>
-</div>
+[Connect with me on LinkedIn ↗](https://www.linkedin.com/in/aryav-gaur-330a19412/)
 

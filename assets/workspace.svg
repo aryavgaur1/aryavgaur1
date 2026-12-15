@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" role="img" aria-labelledby="title desc">
+  <title id="title">Five tools, one Nexora OS workspace</title>
+  <desc id="desc">Moving pulses carry context from Gmail, Slack, Notion, Jira and Salesforce into Nexora OS.</desc>
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif }
+    .app { fill:#e6edf6; font-size:18px; font-weight:500; text-anchor:middle }
+    .beam { stroke-dasharray:15 105; stroke-dashoffset:15; animation:flow 3.6s ease-in-out infinite }
+    .light { animation:pulse 3.6s ease-in-out infinite }
+    @keyframes flow { 0% {stroke-dashoffset:15} 76%,100% {stroke-dashoffset:-100} }
+    @keyframes pulse { 0%,45%,100% {opacity:.18} 76% {opacity:.82} }
+    @media (prefers-reduced-motion:reduce){ .beam,.light {animation:none} .beam {stroke-dashoffset:-45} }
+  </style>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#31425b" opacity=".6"/>
+    </pattern>
+    <linearGradient id="edge" x2="1" y2="0">
+      <stop stop-color="#76ddce"/><stop offset="1" stop-color="#8cafff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="232" rx="18" fill="#0d1522"/>
+  <rect width="800" height="232" rx="18" fill="url(#dots)"/>
+  <g transform="translate(80 40)" fill="none" stroke-width="9" stroke-linejoin="round">
+    <path d="M-17 15V-12" stroke="#4285f4"/><path d="M17 15V-12" stroke="#34a853"/>
+    <path d="M-17-12 0 1 17-12" stroke="#ea4335"/>
+    <path d="M-17-5V-12L-10-7" stroke="#c5221f"/><path d="M17-5V-12L10-7" stroke="#fbbc04"/>
+  </g>
+  <g transform="translate(240 40)">
+    <g transform="rotate(0)" fill="#36c5f0"><rect x="-21" y="-10" width="20" height="9" rx="4.5"/><path d="M-1-12h-4.5A4.5 4.5 0 1 1-1-16.5Z"/></g>
+    <g transform="rotate(90)" fill="#2eb67d"><rect x="-21" y="-10" width="20" height="9" rx="4.5"/><path d="M-1-12h-4.5A4.5 4.5 0 1 1-1-16.5Z"/></g>
+    <g transform="rotate(180)" fill="#ecb22e"><rect x="-21" y="-10" width="20" height="9" rx="4.5"/><path d="M-1-12h-4.5A4.5 4.5 0 1 1-1-16.5Z"/></g>
+    <g transform="rotate(270)" fill="#e01e5a"><rect x="-21" y="-10" width="20" height="9" rx="4.5"/><path d="M-1-12h-4.5A4.5 4.5 0 1 1-1-16.5Z"/></g>
+  </g>
+  <g transform="translate(400 40)" stroke="#f6f9fd" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M-19-17 11-20 19-13V17L-11 20-19 12Z" fill="#0d1522"/>
+    <path d="M-19-17-11-10 19-13 11-20Z" fill="#f6f9fd"/><path d="M-11-10V20"/>
+    <path d="M-6 13-1 12M-4 12V-5L-1-5 11 11 12 11V-6M8-6 15-7M-7-5-2-5" fill="none" stroke-width="3"/>
+  </g>
+  <g transform="translate(560 40)">
+    <path d="M-8-20H20V8A14 14 0 0 1 6-6 14 14 0 0 1-8-20" fill="#74b5ff"/>
+    <path d="M-15-12H12V15A14 14 0 0 1-1 1 14 14 0 0 1-15-12" fill="#388bff"/>
+    <path d="M-22-4H5V22A14 14 0 0 1-8 9 14 14 0 0 1-22-4" fill="#1868db"/>
+  </g>
+  <g transform="translate(720 40)">
+    <path d="M-21 13a11 11 0 0 1-3-21 14 14 0 0 1 24-8 12 12 0 0 1 21 5 13 13 0 1 1-1 25A12 12 0 0 1 2 16a13 13 0 0 1-23-3Z" fill="#138fd0"/>
+    <text y="4" text-anchor="middle" fill="#fff" font-size="11" font-weight="600" letter-spacing="-.4">salesforce</text>
+  </g>
+  <g class="app">
+    <text x="80" y="88">Gmail</text>
+    <text x="240" y="88">Slack</text>
+    <text x="400" y="88">Notion</text>
+    <text x="560" y="88">Jira</text>
+    <text x="720" y="88">Salesforce</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="2.5">
+    <path d="M80 103V117Q80 132 95 132H329Q344 132 344 147V161" stroke="#ff897c" opacity=".23"/>
+    <path class="beam" d="M80 103V117Q80 132 95 132H329Q344 132 344 147V161" pathLength="100" stroke="#ff897c" style="animation-delay:-0.35s"/>
+    <path d="M240 103V107Q240 119 252 119H356Q372 119 372 135V161" stroke="#49e2bd" opacity=".23"/>
+    <path class="beam" d="M240 103V107Q240 119 252 119H356Q372 119 372 135V161" pathLength="100" stroke="#49e2bd" style="animation-delay:-0.15s"/>
+    <path d="M400 103V161" stroke="#e3eaff" opacity=".23"/>
+    <path class="beam" d="M400 103V161" pathLength="100" stroke="#e3eaff" style="animation-delay:0s"/>
+    <path d="M560 103V107Q560 119 548 119H444Q428 119 428 135V161" stroke="#649aff" opacity=".23"/>
+    <path class="beam" d="M560 103V107Q560 119 548 119H444Q428 119 428 135V161" pathLength="100" stroke="#649aff" style="animation-delay:-0.15s"/>
+    <path d="M720 103V117Q720 132 705 132H471Q456 132 456 147V161" stroke="#50cdfa" opacity=".23"/>
+    <path class="beam" d="M720 103V117Q720 132 705 132H471Q456 132 456 147V161" pathLength="100" stroke="#50cdfa" style="animation-delay:-0.35s"/>
+  </g>
+  <rect class="light" x="284" y="159" width="232" height="56" rx="17" stroke="url(#edge)" stroke-width="6" fill="none" opacity=".24"/>
+  <rect x="287" y="162" width="226" height="50" rx="14" fill="#142539" stroke="url(#edge)" stroke-width="1.7"/>
+  <path d="M322 198V176L344 198V176" fill="none" stroke="#6de3ce" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="361" y="195" fill="#f0f5ff" font-size="24" font-weight="700" letter-spacing="-.5">Nexora OS</text>
+</svg>

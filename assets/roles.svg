@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 44" width="520" height="44" role="img" aria-labelledby="title">
+  <title id="title">Founder and CEO at Nexora OS, co-founder at NextWaveIndia, and FOSSASIA contributor</title>
+  <style>
+    text { font: bold 23px 'SFMono-Regular',Consolas,'Liberation Mono',monospace }
+    .cursor { animation: blink 1s step-end infinite }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes type { 0%, 33.333%, 100% { transform:translateX(0) } 12%, 27% { transform:translateX(var(--span)) } }
+    @keyframes show { 0%, 33.32% { opacity:1 } 33.333%, 100% { opacity:0 } }
+    .line { animation: show 13.5s linear var(--delay) infinite }
+    .reveal { animation: type 13.5s steps(var(--letters),end) var(--delay) infinite }
+    @media (prefers-reduced-motion: reduce) {
+      .line,.cursor,.reveal { animation:none }
+      .line:not(.first) { display:none }
+      .reveal { transform:translateX(var(--span)) }
+    }
+  </style>
+  <path d="m4 12 11 10L4 32" fill="none" stroke="#159d91" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(30 0)">
+    <g class="line first" fill="#159d91" style="--delay:-1.7s;--span:364px;--letters:26" opacity="1">
+      <clipPath id="reveal0"><rect class="reveal" x="-440" width="440" height="44"/></clipPath>
+      <text y="30" textLength="364" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal0)">Founder &amp; CEO at Nexora OS</text>
+      <g class="reveal"><rect class="cursor" x="3" y="9" width="3" height="26" rx="1"/></g>
+    </g>
+    <g class="line" fill="#9971e8" style="--delay:-10.7s;--span:378px;--letters:27" opacity="0">
+      <clipPath id="reveal1"><rect class="reveal" x="-440" width="440" height="44"/></clipPath>
+      <text y="30" textLength="378" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal1)">Co-founder at NextWaveIndia</text>
+      <g class="reveal"><rect class="cursor" x="3" y="9" width="3" height="26" rx="1"/></g>
+    </g>
+    <g class="line" fill="#3289e3" style="--delay:-6.2s;--span:322px;--letters:23" opacity="0">
+      <clipPath id="reveal2"><rect class="reveal" x="-440" width="440" height="44"/></clipPath>
+      <text y="30" textLength="322" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal2)">Open source at FOSSASIA</text>
+      <g class="reveal"><rect class="cursor" x="3" y="9" width="3" height="26" rx="1"/></g>
+    </g>
+  </g>
+</svg>
