@@ -19,27 +19,28 @@ I’m **Aryav Gaur**, a full-stack developer in Bengaluru studying Applied AI at
 - **NVIDIA 6G Developer Program** · I was [accepted into the program](https://www.linkedin.com/feed/update/urn:li:activity:7535407560917487618/) to explore AI for wireless networks with NVIDIA AI Aerial.
 - **FOSSASIA** · My [Visdom pull request](https://github.com/fossasia/visdom/pull/2157) preserves fractional video frame rates in the Python client, so 29.97 fps stays 29.97 fps.
 
-## Building Nexora OS
+## Selected work
 
-I’m building an **AI operating system for companies** that brings Gmail, Slack, Notion, Jira and Salesforce into one workspace. Teams can ask a question across the tools they already use.
+### [Nexora OS](https://github.com/aryavgaur1/Ai-operating-system) · AI operating system
+
+`TypeScript` `Next.js` `Express`
+
+I’m building Nexora OS to bring Gmail, Slack, Notion, Jira and Salesforce into **one intelligent workspace**. Teams can ask a single question across the tools they already use.
 
 <a href="https://github.com/aryavgaur1/Ai-operating-system"><img src="assets/workspace.svg" width="100%" alt="Gmail, Slack, Notion, Jira and Salesforce feed into Nexora OS" /></a>
 
 > **“Why is Project Phoenix delayed?”**<br />
 > The demo connects Slack messages, Jira tickets and Notion notes to explain what happened. Ask it to email the client and you can review the draft before it goes out.
 
-[Visit Nexora OS ↗](https://nexoraos.co.in/) &nbsp; · &nbsp; [Explore the TypeScript prototype](https://github.com/aryavgaur1/Ai-operating-system) &nbsp; · &nbsp; [Run the demo with sample data](https://github.com/aryavgaur1/Ai-operating-system#running-it-locally)
+[View repository](https://github.com/aryavgaur1/Ai-operating-system) &nbsp; · &nbsp; [Run the demo with sample data](https://github.com/aryavgaur1/Ai-operating-system#running-it-locally) &nbsp; · &nbsp; [Visit Nexora OS ↗](https://nexoraos.co.in/)
 
-## Selected work
+### [TabTrace](https://github.com/aryavgaur1/tabtrace-) · Browser history simulator
 
-**[TabTrace](https://github.com/aryavgaur1/tabtrace-)** &nbsp; `JavaScript` `Node.js` `GSAP`<br />
-Rewind a browser session, inspect each tab’s history and bring back closed tabs. I checked **6,000 actions** against an independent history model.
+`JavaScript` `Node.js` `GSAP`
 
-**TalentMatch** &nbsp; `React` `TypeScript` `Zod`<br />
-Applicants and recruiters can see how each criterion changes a match score. I combined three datasets, removed duplicates and kept the source of each record visible.
+Rewind a browsing session, inspect each tab’s history and recover closed tabs. The timeline shows how every action changes the browser’s state. I checked **6,000 actions** against an independent history model.
 
-**[NextWaveIndia](https://github.com/aryavgaur1/nextwaveindia-)** &nbsp; `Node.js` `Express` `Railway`<br />
-I built client sites including [Classic Silver Palace](https://github.com/aryavgaur1/classic-silver-jwels) and automated background removal for a **33-product** Amazon catalogue.
+[View repository](https://github.com/aryavgaur1/tabtrace-) &nbsp; · &nbsp; [Run TabTrace locally](https://github.com/aryavgaur1/tabtrace-#run)
 
 ## Tools I use
 
