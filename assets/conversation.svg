@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="244" viewBox="0 0 760 244" role="img" aria-labelledby="title description">
+  <title id="title">Hey, I’m Aryav Gaur 👋</title>
+  <desc id="description">A short chat about my AI workspace Nexora OS, my browser simulator TabTrace and my contribution to FOSSASIA’s Visdom.</desc>
+  <style>
+    text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; fill:#162237 }
+    .bubble { fill:#eff3f8; stroke:#dde5ef; stroke-width:1 }
+    .sub { fill:#33455d; font-size:22px; letter-spacing:-.3px }
+    .dot { fill:#738397; animation:hop .96s ease-in-out infinite }
+    .out { fill:#fff; font-size:23px; font-weight:550; letter-spacing:-.32px }
+    .who { fill:#0a3836; font-size:20px; font-weight:800; text-anchor:middle; letter-spacing:-1px }
+    .project { font-weight:700; font-size:24px; letter-spacing:-.65px }
+    .hello { font-size:29px; letter-spacing:-1px; font-weight:700 }
+    @media (prefers-color-scheme:dark) {
+      text { fill:#f4f8ff } .sub { fill:#d4ddec }
+      .bubble { fill:#1b2330; stroke:#303b4b } .dot { fill:#b3c3d8 }
+    }
+    .greeting { animation:greet 22.5s both infinite }
+    .incoming { animation:firstDots 22.5s both infinite }
+    .heart { animation:react 22.5s both infinite; transform-origin:381px 57px }
+    .question,.thinking,.answer { animation-duration:22.5s; animation-delay:var(--start); animation-iteration-count:infinite; animation-fill-mode:both }
+    .promptDots { animation:prompt 7.5s both infinite }
+    @keyframes prompt { 0%,1% {opacity:0} 4%,13% {opacity:1} 14.5%,100% {opacity:0} }
+    .question { animation-name:ask }
+    .thinking { animation-name:wait }
+    .answer { animation-name:reply }
+    @keyframes hop { 0%,60%,100% {transform:translateY(0);opacity:.6} 30% {transform:translateY(-5px);opacity:1} }
+    @keyframes firstDots { 0%,2.5% {opacity:1} 3%,100% {opacity:0} }
+    @keyframes greet {
+      0%,2.6% {opacity:0;transform:translate(-7px,8px)}
+      4.2%,98% {opacity:1;transform:translate(0,0)}
+      100% {opacity:0;transform:translateY(-4px)}
+    }
+    @keyframes react {
+      0%,5% {opacity:0; transform:scale(.25)}
+      6.4% {opacity:1;transform:scale(1.18)}
+      7.5%,98% {opacity:1;transform:scale(1)}
+      100% {opacity:0;transform:scale(.7)}
+    }
+    @keyframes ask {
+      0%,4.9% {opacity:0;transform:translate(14px,6px)}
+      6.5%,31.8% {opacity:1;transform:translate(0,0)}
+      33.3%,100% {opacity:0;transform:translateY(-6px)}
+    }
+    @keyframes wait { 0%,6.7% {opacity:0} 7.4%,11.4% {opacity:1} 11.9%,100% {opacity:0} }
+    @keyframes reply {
+      0%,11.6% {opacity:0;transform:translate(-9px,8px)}
+      13.3%,31.8% {opacity:1;transform:translate(0,0)}
+      33.3%,100% {opacity:0;transform:translateY(-6px)}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .greeting,.incoming,.question,.thinking,.answer,.heart,.dot {animation:none}
+      .incoming,.thinking,.later,.promptDots {display:none}
+    }
+  </style>
+  <defs>
+    <g id="dots">
+      <rect class="bubble" width="83" height="46" rx="23"/>
+      <circle class="dot" cx="24" cy="25" r="5"/>
+      <circle class="dot" cx="41.5" cy="25" r="5" style="animation-delay:-.81s"/>
+      <circle class="dot" cx="59" cy="25" r="5" style="animation-delay:-.66s"/>
+    </g>
+    <g id="avatar">
+      <circle cx="29" cy="30" r="25" fill="#80efd4"/>
+      <text x="28.5" y="37.3" class="who">AG</text>
+    </g>
+    <linearGradient id="blue" x2="1" y2=".4"><stop stop-color="#245dcc"/><stop offset="1" stop-color="#5145ca"/></linearGradient>
+  </defs>
+  <use href="#avatar" x="0" y="6"/>
+  <g class="incoming"><use href="#dots" x="69" y="13"/></g>
+  <g class="greeting">
+    <path class="bubble" d="M94 6H370Q396 6 396 32V39Q396 65 370 65H92Q79 65 72 59L60 64Q67 55 67 42V32Q67 6 94 6Z"/>
+    <text x="88" y="45" class="hello">Hey, I’m Aryav Gaur <tspan font-size="26">👋</tspan></text>
+  </g>
+  <g transform="translate(36 0)"><g class="heart">
+    <circle cx="345" cy="57" r="15" fill="#ffdfeb" stroke="#f6a9bf"/>
+    <path d="M345 64C341 61 334 56 337 52Q341 48 345 53Q349 48 353 52C356 56 349 61 345 64Z" fill="#e33869"/>
+  </g></g>
+  <g class="promptDots"><use href="#dots" x="667" y="87"/></g>
+  <g style="--start:0s">
+    <g class="question">
+      <g transform="translate(426 83)">
+        <path fill="url(#blue)" d="M26 0H298Q324 0 324 26V32Q324 44 330 52L317 48Q310 54 298 54H26Q0 54 0 28V26Q0 0 26 0Z"/>
+        <text x="22" y="35" class="out">What are you building?</text>
+        <path transform="translate(280 23)" d="m0 5 5 5 10-11M9 6l4 4 10-11" stroke="#c3edff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+    <g class="thinking"><use href="#dots" x="69" y="163"/></g>
+    <g class="answer">
+      <g transform="translate(67 151)">
+        <path class="bubble" d="M26 0H397Q423 0 423 26V60Q423 86 397 86H26Q13 86 6 80L-7 85Q0 75 0 60V26Q0 0 26 0Z"/>
+        <rect x="17" y="17" width="52" height="52" rx="16" fill="#80efd4"/>
+        <g transform="translate(43 43)" fill="none" stroke="#172841" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 11V-11L11 11V-11"/></g>
+        <text x="86" y="35" class="project">Nexora OS</text>
+        <text x="86" y="64" class="sub">One AI workspace for five apps.</text>
+      </g>
+    </g>
+  </g>
+  <g class="later" style="--start:7.5s">
+    <g class="question">
+      <g transform="translate(340 83)">
+        <path fill="url(#blue)" d="M26 0H384Q410 0 410 26V32Q410 44 416 52L403 48Q396 54 384 54H26Q0 54 0 28V26Q0 0 26 0Z"/>
+        <text x="22" y="35" class="out">What’s your latest side project?</text>
+        <path transform="translate(366 23)" d="m0 5 5 5 10-11M9 6l4 4 10-11" stroke="#c3edff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+    <g class="thinking"><use href="#dots" x="69" y="163"/></g>
+    <g class="answer">
+      <g transform="translate(67 151)">
+        <path class="bubble" d="M26 0H465Q491 0 491 26V60Q491 86 465 86H26Q13 86 6 80L-7 85Q0 75 0 60V26Q0 0 26 0Z"/>
+        <rect x="17" y="17" width="52" height="52" rx="16" fill="#b8ceff"/>
+        <g transform="translate(43 43)" fill="none" stroke="#172841" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12-3A12 12 0 1 1-10 8M-12-12V-3H-3M0-6V1L5 4"/></g>
+        <text x="86" y="35" class="project">TabTrace</text>
+        <text x="86" y="64" class="sub">Replay a browsing session, tab by tab.</text>
+      </g>
+    </g>
+  </g>
+  <g class="later" style="--start:15s">
+    <g class="question">
+      <g transform="translate(418 83)">
+        <path fill="url(#blue)" d="M26 0H306Q332 0 332 26V32Q332 44 338 52L325 48Q318 54 306 54H26Q0 54 0 28V26Q0 0 26 0Z"/>
+        <text x="22" y="35" class="out">Any open source work?</text>
+        <path transform="translate(288 23)" d="m0 5 5 5 10-11M9 6l4 4 10-11" stroke="#c3edff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+    <g class="thinking"><use href="#dots" x="69" y="163"/></g>
+    <g class="answer">
+      <g transform="translate(67 151)">
+        <path class="bubble" d="M26 0H437Q463 0 463 26V60Q463 86 437 86H26Q13 86 6 80L-7 85Q0 75 0 60V26Q0 0 26 0Z"/>
+        <rect x="17" y="17" width="52" height="52" rx="16" fill="#d2baff"/>
+        <g transform="translate(43 43)" fill="none" stroke="#172841" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-10" width="26" height="20" rx="4"/><path d="m-4-5 9 5-9 5Z" stroke-width="2" fill="#202345"/></g>
+        <text x="86" y="35" class="project">Visdom at FOSSASIA</text>
+        <text x="86" y="64" class="sub">A fix to keep 29.97 fps at 29.97 fps.</text>
+      </g>
+    </g>
+  </g>
+</svg>

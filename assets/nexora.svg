@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="40" viewBox="0 0 143 40">
+  <title>Nexora OS</title>
+  <rect x="1" y="1" width="141" height="38" rx="12" fill="#cdf7eb"/>
+  <g transform="translate(13 10) scale(.8333)" color="#005345"><path d="M4 20V4l16 16V4" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <text x="41" y="25.5" fill="#005345" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15.5" font-weight="600">Nexora OS</text>
+</svg>
